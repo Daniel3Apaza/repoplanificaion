@@ -1,0 +1,140 @@
+:root {
+  --brand-light: #55d4ff;
+  --brand-mid: #00a9f4;
+  --brand-dark: #0b66d6;
+  --muted: #6c757d;
+  --card-bg: #ffffff;
+  --surface: #f6fbff;
+  --login-bg-url: url('/src/assets/login-bg.jpg');
+  /* editar según tu ubicación */
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, var(--surface), #ffffff 60%);
+  color: #1b2b3a;
+}
+
+.navbar.bg-primary,
+.navbar.bg-primary .navbar-brand {
+  background: linear-gradient(90deg, var(--brand-light), var(--brand-mid));
+  color: #fff !important;
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.navbar .navbar-text {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--brand-mid), var(--brand-dark));
+  border: none;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(11, 102, 214, 0.18);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  filter: brightness(0.98);
+}
+
+.card {
+  border: 1px solid rgba(10, 40, 80, 0.04);
+  background: var(--card-bg);
+  border-radius: .5rem;
+  box-shadow: 0 6px 18px rgba(11, 102, 214, 0.06);
+}
+
+.table thead th {
+  background: linear-gradient(90deg, rgba(0, 169, 244, 0.06), rgba(11, 102, 214, 0.03));
+  color: var(--brand-dark);
+  border-bottom: 2px solid rgba(11, 102, 214, 0.06);
+}
+
+.badge.bg-primary,
+.badge.bg-info,
+.badge.bg-success,
+.badge.bg-warning {
+  border-radius: .375rem;
+  padding: .35em .6em;
+  font-weight: 600;
+}
+
+.badge.bg-primary {
+  background: var(--brand-mid);
+  color: #fff;
+}
+
+.badge.bg-info {
+  background: var(--brand-light);
+  color: #003044;
+}
+
+.badge.bg-success {
+  background: #28a745;
+  color: #fff;
+}
+
+.badge.bg-warning {
+  background: #ffc107;
+  color: #212529;
+}
+
+.modal-content {
+  border-radius: .6rem;
+  box-shadow: 0 10px 30px rgba(11, 102, 214, 0.08);
+}
+
+.form-text,
+small.form-text {
+  color: var(--muted);
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 .15rem rgba(0, 169, 244, 0.18);
+  border-color: var(--brand-mid);
+}
+
+.text-brand {
+  color: var(--brand-mid) !important;
+}
+
+
+
+
+.login-page {
+  background: linear-gradient(rgba(2, 40, 80, 0.45), rgba(2, 40, 80, 0.25)), var(--login-bg-url) center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(11, 102, 214, 0.06);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(11, 102, 214, 0.08);
+}
+
+@media (max-width: 576px) {
+  .navbar .navbar-text {
+    display: none;
+  }
+
+  .login-card {
+    padding: 18px;
+  }
+
+  :root {
+    --login-bg-url: url('assets/AdobeStock_271392990.jpeg');
+  }
+}
